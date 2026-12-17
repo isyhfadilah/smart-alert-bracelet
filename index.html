@@ -152,40 +152,25 @@
 
 <section class="slide core-code-slide" data-title="Kode inti deteksi gerak">
 <header class="slide-head"><div><div class="kicker">Program inti · 1 dari 3</div><h2>MPU-6050 mengenali indikasi gerak jatuh</h2></div><p class="head-note">Akselerasi tiga sumbu diringkas menjadi satu nilai resultan.</p></header>
-<div class="content code-layout"><pre class="code-block">Wire.begin(21, 22);
+<div class="content code-layout"><pre class="code-block">constexpr float ACCEL_HIGH = 20.0;
+constexpr float ACCEL_LOW = 3.0;
+constexpr unsigned long STABILIZE_MS = 4000;
 
 if (!mpu.begin()) {
-  Serial.println(
-    "MPU-6050 belum aktif. Cek kabel SDA=21, SCL=22, VCC=3V3, GND."
-  );
-
-  while (1) {
-    delay(1000);
-  }
+  Serial.println("MPU-6050 belum aktif");
 }
-
 mpu.setAccelerometerRange(MPU6050_RANGE_8_G);
 mpu.setFilterBandwidth(MPU6050_BAND_21_HZ);
 
-sensors_event_t a, g, temp;
-mpu.getEvent(&a, &g, &temp);
-
+mpu.getEvent(&amp;a, &amp;g, &amp;temp);
 float totalAccel = sqrt(
-  a.acceleration.x * a.acceleration.x +
-  a.acceleration.y * a.acceleration.y +
-  a.acceleration.z * a.acceleration.z
+  sq(a.acceleration.x) +
+  sq(a.acceleration.y) +
+  sq(a.acceleration.z)
 );
-
-if (!statusAlarm) {
-  if (!waitingStability &&
-      (totalAccel > FALL_ACCEL_HIGH || totalAccel < FALL_ACCEL_LOW)) {
-    waitingStability = true;
-    motionDetectedAt = now;
-
-    Serial.println(
-      "[MOTION] Spike terdeteksi! Menunggu 4 detik untuk stabilisasi & cek BPM..."
-    );
-  }
+if (totalAccel &gt; ACCEL_HIGH || totalAccel &lt; ACCEL_LOW) {
+  delay(STABILIZE_MS);
+  // lanjutkan ke pemeriksaan BPM
 }</pre><aside class="code-copy"><div class="code-note-heading"><span class="code-note-number">01</span><div><span class="code-note-kicker">SENSOR GERAK</span><h3>MPU-6050</h3></div></div><p class="code-note-lead">Gerak melewati ambang menjadi indikasi awal, bukan konfirmasi jatuh.</p><dl class="code-facts"><div><dt>Bus</dt><dd>I²C · SDA 21 / SCL 22</dd></div><div><dt>Ambang</dt><dd>&gt;20,0 atau &lt;3,0 m/s²</dd></div><div><dt>Jeda</dt><dd>4 detik sebelum validasi BPM</dd></div></dl></aside></div>
 <footer class="slide-foot"><span>Cuplikan logika poin 1 pada laporan · ambang perlu diuji dan dikalibrasi.</span><span class="section-name"></span></footer></section>
 <section class="slide core-code-slide" data-title="Kode inti simulasi BPM">
