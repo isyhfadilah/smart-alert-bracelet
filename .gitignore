@@ -1,0 +1,18 @@
+# Office temporary & lock files
+~$*.docx
+~$*.pptx
+~$*.xlsx
+*.tmp
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Firmware / IoT build artifacts (if added later)
+.pio/
+build/
+*.bin
+*.elf

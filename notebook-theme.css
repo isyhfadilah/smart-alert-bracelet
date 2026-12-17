@@ -1,0 +1,33 @@
+/* Editorial notebook theme, adapted from the supplied Threads presentation. */
+:root{--navy:#171717;--navy2:#292929;--ink:#101010;--muted:#545454;--line:#dedede;--paper:#fff;--white:#fff;--mint:#ededed;--green:#222;--orange:#333;--blue:#555;--red:#666;--gold:#ddd}
+body{background:#e5e5e5;font-family:Arial,Helvetica,sans-serif}
+.viewport{inset:12px 12px 82px}
+.stage{width:min(calc(100vw - 24px),calc((100vh - 94px)*16/9));height:auto;aspect-ratio:16/9;border-radius:16px;box-shadow:0 16px 70px #00000014;background:white}
+.slide,.slide.dark,.slide.cover{background:white!important;color:#111;padding:4.1% 5% 4.5% 7.2%;gap:3%}
+.slide:before{content:'';position:absolute;left:3.8%;top:16%;bottom:8%;width:2px;background:#e4e4e4;pointer-events:none}
+.slide:after{content:'';position:absolute;left:calc(3.8% - 5px);top:17%;width:9px;height:9px;border:2px solid #111;background:white;border-radius:50%;pointer-events:none}
+.cover:before,.cover:after,.closing:before,.closing:after{display:none}
+.slide h2,.dark h2{color:#111;font-size:2.9cqw;letter-spacing:-.065em;font-weight:750;line-height:1.1}
+.kicker,.dark .kicker,.cover .kicker{color:#505050;font-size:.7em;letter-spacing:.11em}
+.slide-head{align-items:start;gap:2em}.head-note,.dark .head-note{color:#606060;font-size:.77em;max-width:27%}
+.card,.issue,.alg-card,.field,.result-item,.person,.limits-card,.role,.stack-row,.ref,.flow-step{background:#f5f5f5;border:1px solid #ddd;border-radius:16px;box-shadow:none}
+.card p,.issue p,.alg-card p,.result-item p,.person p,.stack-row p,.limits-card ul,.code-copy p{color:#444}
+.tag,.tag.mint,.tag.orange,.tag.blue,.tag.gold,.tag.red{background:#171717;color:white;border:1px solid #171717;font-weight:600}
+.goal .icon,.issue b,.stack-row .badge,.ref .rn{background:#171717;color:white;border-radius:50%}
+.number{color:#111}.stat-card{background:#171717;color:white}.stat-card .number{color:white}.stat-card p{color:#ddd}
+.callout,.notice,.sim-note,.branch,.branch.manual,.status-banner{background:#f4f4f4;color:#444;border:0;border-left:3px solid #222;border-radius:0 12px 12px 0}
+.branch b{color:#111}.branch p{color:#555}.flow-step .num{background:#171717;color:white}
+.flow-step:last-child{background:#171717;color:white}.flow-step:last-child p{color:#ddd}.flow-step:last-child .num{background:white;color:#111}
+.architecture{gap:1.1em}.arch-box,.arch-user,.bracelet,.arch-cloud,.arch-app{background:#fafafa;border:1px solid #ccc;border-radius:16px;color:#111}.bracelet{border:2px solid #222}.arch-part,.arch-part.orange,.arch-part.blue,.arch-part.yellow{background:white;border-color:#ddd}.arch-local{background:#171717;color:white}.arch-arrow{background:#777}.arch-arrow:after{border-left-color:#777}
+.logic,.code-block{background:#171717;color:#f5f5f5}.logic .down{color:white}.logic-step{color:white}.field span{color:#555}.limits-card.future{background:#fafafa;border-color:#ccc}
+.pin-table th,.requirement-table th{background:#171717;color:white}.pin-table td,.requirement-table td{color:#252525;border-color:#e4e4e4}.pin-table tr:nth-child(even),.requirement-table tr:nth-child(even){background:#f6f6f6}.pin-table,.requirement-table{border:1px solid #ddd;border-radius:14px;overflow:hidden}
+.diagram-frame{background:white;border-color:#ddd;border-radius:16px}.source-note a,.ref a{color:#111;text-underline-offset:3px}
+.avatar,.closing .mark{background:#171717;color:white}.photo-slot{border-color:#aaa;color:#555}.poster-new>div{border-color:#ddd;background:#fafafa}
+.slide-foot,.dark .slide-foot{color:#606060;border-color:#dedede;font-size:.63em;letter-spacing:.035em}.slide-foot .section-name{color:#111}
+.cover{grid-template-columns:1.13fr .87fr;gap:5%;padding:6% 6% 6% 7.2%}.cover h1{color:#111;font-size:5.8cqw;line-height:1.02;letter-spacing:-.07em;margin:.65em 0 .35em}.cover-sub{color:#444;font-size:1.05em}.cover-meta span{color:#333;border-color:#ccc;background:#fafafa}.cover-team div{border-color:#222}.cover-team strong{color:#111}.cover-team small{color:#666}
+.cover-art{display:block;height:auto;padding:1.4em;border:1px solid #d6d6d6;border-radius:24px;background:#fafafa;box-shadow:9px 13px 0 #efefef;transform:rotate(2deg)}
+.post-head{display:flex;align-items:center;gap:.7em;font-size:.8em}.post-avatar{display:grid;place-items:center;background:#171717;color:white;border-radius:50%;width:2.6em;height:2.6em;font-weight:800}.post-head small{display:block;color:#666;font-size:.8em;margin-top:.3em}.post-thread{margin-left:1em;padding:.9em 0 .9em 1.4em;border-left:2px solid #ddd}.post-thread p{font-size:1.07em;line-height:1.45;margin:0 0 .6em;color:#222}.post-thread small{color:#666;font-size:.7em}.post-reply{margin-left:1em;padding:.8em 0 .8em 1.4em;border-left:2px solid #ddd;font-size:.87em;line-height:1.5}.post-reply b{display:block;font-size:.73em;letter-spacing:.08em;color:#666;margin-bottom:.4em}.post-tags{display:flex;gap:.5em;margin-top:1em}.post-tags span{border:1px solid #ccc;border-radius:25px;padding:.45em .7em;font-size:.65em}.post-tags span:first-child{background:#171717;color:white;border-color:#171717}
+.closing p{color:#555}.progress{background:#eee;height:3px}.progress>i{background:#171717}
+.controls{left:0;right:0;bottom:0;height:76px;justify-content:center;gap:10px;background:transparent;border:0;border-radius:0;backdrop-filter:none;padding:12px}.controls button{height:42px;width:46px;border-radius:25px;background:white;color:#222;border:1px solid #c3c3c3;font-size:18px}.controls button:hover:not(:disabled){background:#f4f4f4;box-shadow:0 3px 10px #00000010}.controls #next{background:#171717;color:white}.counter{color:#444;font-size:13px;min-width:65px}.hint{color:#555;bottom:30px;font-size:10px}.slide-picker{max-width:220px;height:42px;border:1px solid #c3c3c3;border-radius:25px;padding:0 15px;background:white;color:#222;font:13px Arial,sans-serif}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #111;outline-offset:3px}
+.slide:not([hidden]){animation:page-enter .2s ease}@keyframes page-enter{from{opacity:.4;transform:translateX(8px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){.slide:not([hidden]){animation:none}}@media(max-width:1100px){.hint{display:none}}@media(max-width:600px){.slide-picker{max-width:120px}.controls{gap:6px}.stage{border-radius:8px}}
+

@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10243a">
+  <title>Smart Alert Bracelet — Presentasi</title>
+  <style>
+    :root{--navy:#10243a;--navy2:#173650;--ink:#152b3e;--muted:#627486;--line:#d8e1e8;--paper:#f5f8fa;--white:#fff;--mint:#b9edda;--green:#176b55;--orange:#f2a15e;--blue:#4b8fc4;--red:#e26357;--gold:#f4d878;--shadow:0 24px 70px #06152355}
+    *{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;overflow:hidden}body{background:#081521;color:var(--ink);font-family:Inter,"Segoe UI",Arial,sans-serif}.viewport{position:fixed;inset:0;display:grid;place-items:center;overflow:hidden}.stage{position:relative;width:min(100vw,177.7778vh);height:min(100vh,56.25vw);aspect-ratio:16/9;container-type:inline-size;overflow:hidden;background:var(--paper);box-shadow:var(--shadow);isolation:isolate}.slide{position:absolute;inset:0;display:grid;grid-template-rows:auto 1fr auto;gap:2.5%;padding:5.1% 6% 4.4%;overflow:hidden;background:var(--paper);font-size:clamp(10px,1.06cqw,18px)}.slide[hidden]{display:none!important}.slide.dark{background:var(--navy);color:#f5f8fa}.slide-head{display:flex;align-items:end;justify-content:space-between;gap:4%;min-width:0}.slide-head>div{min-width:0}.kicker{display:flex;align-items:center;gap:.65em;color:var(--green);font-size:.75em;font-weight:850;letter-spacing:.13em;text-transform:uppercase}.kicker:before{content:"";width:1.6em;height:.22em;border-radius:9px;background:currentColor}.dark .kicker{color:var(--mint)}h1,h2,h3,p{margin-top:0}.slide h2{margin:.35em 0 0;color:var(--ink);font-size:clamp(25px,2.65cqw,46px);line-height:1.04;letter-spacing:-.045em}.dark h2{color:#fff}.head-note{max-width:35%;margin:0;color:var(--muted);font-size:.86em;line-height:1.42;text-align:right}.dark .head-note{color:#b9c8d6}.slide-foot{display:flex;align-items:center;justify-content:space-between;gap:1em;color:var(--muted);font-size:.68em;line-height:1.35}.dark .slide-foot{color:#adbfce}.slide-foot .section-name{font-weight:800;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}.content{min-height:0}.card{min-width:0;border:1px solid var(--line);border-radius:1em;background:var(--white);padding:1.15em}.card h3{margin:0;font-size:1.02em;line-height:1.2}.card p{margin:.5em 0 0;color:var(--muted);font-size:.84em;line-height:1.45}.tag{display:inline-flex;align-items:center;gap:.4em;padding:.38em .72em;border-radius:999px;background:#eaf0f4;color:#344b5e;font-size:.7em;font-weight:800}.tag.mint{background:#dff6ec;color:#17614e}.tag.orange{background:#ffeddd;color:#8c4c20}.tag.blue{background:#e1f0fc;color:#2c668e}.tag.gold{background:#fff5cb;color:#79631a}.tag.red{background:#ffe5df;color:#934136}.muted{color:var(--muted)}.small{font-size:.76em;line-height:1.42;color:var(--muted)}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1em;min-height:0}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:.9em;min-height:0}.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:.75em;min-height:0}.number{font-size:2.5em;font-weight:900;letter-spacing:-.07em;color:var(--navy)}.rule{height:1px;background:var(--line);margin:.75em 0}
+    /* Controls and 16:9 navigation */
+    .progress{position:absolute;z-index:10;inset:0 0 auto;height:.42%;background:#ffffff32}.progress>i{display:block;width:0;height:100%;background:var(--orange);transition:width .25s}.controls{position:fixed;z-index:20;right:18px;bottom:14px;display:flex;align-items:center;gap:7px;padding:6px;border:1px solid #ffffff22;border-radius:14px;background:#10243add;color:white;backdrop-filter:blur(12px)}.controls button{width:34px;height:32px;border:0;border-radius:9px;background:#ffffff12;color:white;font-size:18px;cursor:pointer}.controls button:hover:not(:disabled){background:#ffffff2a}.controls button:disabled{opacity:.35;cursor:default}.counter{min-width:56px;text-align:center;font-size:12px;font-variant-numeric:tabular-nums}.hint{position:fixed;z-index:20;left:18px;bottom:20px;color:#d9e4ecaa;font-size:11px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    /* Cover */
+    .cover{grid-template-columns:1.12fr .88fr;grid-template-rows:1fr;align-items:center;gap:2%;padding:7% 7%}.cover .kicker{color:var(--mint)}.cover h1{max-width:8.4em;margin:.42em 0 .3em;color:white;font-size:clamp(42px,5.3cqw,88px);line-height:.93;letter-spacing:-.075em}.cover-sub{max-width:29em;margin:0;color:#c7d5e0;font-size:1.12em;line-height:1.5}.cover-meta{display:flex;flex-wrap:wrap;gap:.55em;margin-top:1.55em}.cover-meta span{padding:.48em .8em;border:1px solid #ffffff2e;border-radius:99px;color:#eff5f8;font-size:.75em}.cover-team{display:flex;gap:1.35em;margin-top:2em}.cover-team div{border-left:2px solid var(--orange);padding-left:.7em}.cover-team strong{display:block;font-size:.85em}.cover-team small{color:#aebfcd;font-size:.7em}.cover-art{position:relative;display:grid;place-items:center;height:100%;min-height:0}.orbit{position:absolute;width:25em;height:25em;max-width:90%;max-height:90%;border:1px solid #b9edda44;border-radius:50%}.orbit:before,.orbit:after{position:absolute;inset:12%;content:"";border:1px dashed #b9edda44;border-radius:50%}.orbit:after{inset:25%;border-style:solid}.wristband{position:relative;display:grid;place-items:center;width:17em;height:17em;max-width:70%;max-height:70%;border:1px solid #ffffff30;border-radius:3em;background:linear-gradient(145deg,#244761,#132c43);box-shadow:0 24px 60px #0005;transform:rotate(-8deg)}.loop{width:8em;height:8em;border:1.05em solid var(--mint);border-radius:50%;box-shadow:0 0 38px #b9edda33}.face{position:absolute;display:grid;place-items:center;width:4.4em;height:4.4em;border:.3em solid #244761;border-radius:1.2em;background:var(--orange);color:white;font-size:1.2em;font-weight:900}.float{position:absolute;padding:.65em .8em;border:1px solid #ffffff22;border-radius:.8em;background:#173650;color:#eef4f7;font-size:.72em}.float.a{top:18%;right:0}.float.b{bottom:16%;left:0}
+    /* Slide compositions */
+    .stat-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:1em;min-height:0}.stat-card{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:1em;background:var(--navy);color:white}.stat-card .number{color:var(--mint);font-size:3.5em}.stat-card p{margin:0;color:#d1dde5;line-height:1.45}.issue-list{display:grid;gap:.72em}.issue{display:grid;grid-template-columns:2.3em 1fr;align-items:center;gap:.75em;padding:.8em .9em;border:1px solid var(--line);border-radius:.85em;background:white}.issue b{display:grid;place-items:center;width:2.1em;height:2.1em;border-radius:.7em;background:#ffeddd;color:#8c4c20}.issue p{margin:0;font-size:.82em;line-height:1.38}.source-note{font-size:.63em;color:var(--muted);line-height:1.4}.source-note a{color:#2c668e}.goal-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:.8em;align-content:center}.goal{min-height:10em}.goal .icon{display:grid;place-items:center;width:2.5em;height:2.5em;margin-bottom:.9em;border-radius:.8em;background:#dff6ec;color:var(--green);font-weight:900;font-size:1.15em}.goal p{font-size:.78em}.callout{padding:.8em 1em;border-left:3px solid var(--orange);border-radius:.4em;background:#fff3e8;color:#71461f;font-size:.76em;line-height:1.4}
+    .flow-stages{display:grid;grid-template-columns:repeat(4,1fr);gap:1.15em;align-items:center;margin:1.25em 0}.flow-step{position:relative;min-height:8.8em;padding:1em;border:1px solid var(--line);border-radius:1em;background:white}.flow-step:not(:last-child):after{position:absolute;top:50%;right:-1.05em;content:"→";color:#8294a2;font-size:1.3em;font-weight:900}.flow-step .num{display:grid;place-items:center;width:2em;height:2em;margin-bottom:.7em;border-radius:50%;background:var(--navy);color:white;font-size:.78em;font-weight:900}.flow-step b{font-size:.83em}.flow-step p{margin:.4em 0 0;color:var(--muted);font-size:.72em;line-height:1.35}.branch-row{display:grid;grid-template-columns:1fr 1fr;gap:1em}.branch{padding:.95em 1.05em;border-radius:1em;background:#e5f4ed}.branch.manual{background:#fff0e3}.branch b{display:block;margin-bottom:.3em;font-size:.87em}.branch p{margin:0;color:#506676;font-size:.75em;line-height:1.4}
+    .architecture{display:grid;grid-template-columns:.72fr 1.65fr .95fr .9fr;gap:.6em;align-items:stretch;height:100%;min-height:0}.arch-box{position:relative;display:flex;flex-direction:column;justify-content:center;gap:.65em;padding:.75em;border:1px solid #bfd0db;border-radius:1em;background:white;text-align:center}.arch-box h3{margin:0;font-size:.82em}.arch-box p{margin:0;color:var(--muted);font-size:.68em;line-height:1.4}.arch-user{border-color:#acd9c9;background:#effaf5}.bracelet{border:2px solid #6a8ea3;background:#edf4f8}.arch-cloud{border-color:#b7d4e7;background:#eef7fd}.arch-app{border-color:#e4c998;background:#fff8e8}.arch-arrow{position:absolute;z-index:2;top:47%;right:-.8em;width:1.1em;height:2px;background:#547386}.arch-arrow:after{position:absolute;right:-1px;top:-4px;content:"";border-top:5px solid transparent;border-bottom:5px solid transparent;border-left:7px solid #547386}.arch-arrow .label{position:absolute;left:50%;top:-2.2em;transform:translateX(-50%);width:9em;padding:.16em .28em;border-radius:.3em;background:var(--paper);color:#526778;font-size:.56em;line-height:1.2}.bracelet .inside{display:grid;grid-template-columns:1fr 1fr;gap:.5em}.arch-part{padding:.55em .4em;border:1px solid #d2dee6;border-radius:.7em;background:white}.arch-part b{display:block;font-size:.67em}.arch-part small{display:block;margin-top:.22em;color:var(--muted);font-size:.58em;line-height:1.25}.arch-part.orange{background:#fff1e4;border-color:#f2c69e}.arch-part.blue{background:#e5f2fc;border-color:#b7d7ed}.arch-part.yellow{background:#fff7d8;border-color:#e7d88d}.arch-local{margin-top:.1em;padding:.45em;border-radius:.6em;background:#fff4df;color:#795d1f;font-size:.62em;font-weight:800}.arch-foot{margin-top:.55em;color:var(--muted);font-size:.65em;line-height:1.3}
+    .diagram-frame{display:grid;place-items:center;min-height:0;padding:.5em;border:1px solid var(--line);border-radius:1em;background:white}.diagram-frame img{display:block;max-width:100%;max-height:100%;object-fit:contain}.flowchart-img{width:auto;height:100%}.alg-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1em;min-height:0}.alg-cards{display:grid;grid-template-columns:1fr 1fr;gap:.7em}.alg-card{padding:.9em;border:1px solid var(--line);border-radius:.9em;background:white}.alg-card strong{display:block;margin:.35em 0;font-size:1.2em;letter-spacing:-.035em}.alg-card p{margin:0;color:var(--muted);font-size:.71em;line-height:1.4}.logic{display:grid;align-content:center;gap:.55em;padding:1em;border-radius:1em;background:var(--navy);color:white}.logic .logic-step{padding:.55em .7em;border:1px solid #ffffff2b;border-radius:.6em;background:#ffffff0b;font-size:.72em;line-height:1.3}.logic .down{text-align:center;color:var(--mint);font-weight:900}.notice{margin-top:.7em;padding:.65em .75em;border-radius:.65em;background:#fff1e7;color:#804822;font-size:.68em;line-height:1.4}
+    .hardware-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:1em;min-height:0}.schematic{width:100%;height:100%;object-fit:contain;background:#eff0f1;border-radius:.8em}.pin-table{width:100%;border-collapse:collapse;font-size:.72em;background:white;border-radius:.8em;overflow:hidden}.pin-table th,.pin-table td{padding:.52em .58em;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.pin-table th{background:var(--navy);color:white;font-weight:800}.pin-table td:first-child{font-weight:800;white-space:nowrap}.sim-note{margin-top:.65em;padding:.65em .75em;border-radius:.7em;background:#fff1e7;color:#804822;font-size:.68em;line-height:1.4}
+    .data-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:1em;min-height:0}.stack-cards{display:grid;gap:.65em;align-content:center}.stack-row{display:grid;grid-template-columns:2.6em 1fr;gap:.65em;align-items:center;padding:.72em;border:1px solid var(--line);border-radius:.8em;background:white}.stack-row .badge{display:grid;place-items:center;width:2.4em;height:2.4em;border-radius:.7em;background:#e1f0fc;color:#2c668e;font-size:.72em;font-weight:900}.stack-row b{display:block;font-size:.78em}.stack-row p{margin:.18em 0 0;color:var(--muted);font-size:.68em;line-height:1.3}.fields{display:grid;grid-template-columns:repeat(2,1fr);gap:.6em}.field{padding:.75em;border:1px solid var(--line);border-radius:.8em;background:white}.field span{display:block;color:var(--green);font-size:.68em;font-weight:850}.field b{display:block;margin-top:.3em;font-size:.81em}.dashboard{width:100%;height:100%;object-fit:contain;border:1px solid var(--line);border-radius:.8em;background:#fff}.result-grid{display:grid;grid-template-columns:1fr 1fr;gap:1em;min-height:0}.result-list{display:grid;gap:.7em;align-content:center}.result-item{padding:.85em 1em;border:1px solid var(--line);border-radius:.85em;background:white}.result-item b{display:block;font-size:.84em}.result-item p{margin:.3em 0 0;color:var(--muted);font-size:.74em;line-height:1.4}.status-banner{padding:.85em 1em;border-radius:.8em;background:#e4f4ec;color:#1a624c;font-size:.76em;line-height:1.4}
+    .limits{display:grid;grid-template-columns:1fr 1fr;gap:1em;min-height:0}.limits-card{padding:1.15em;border:1px solid var(--line);border-radius:1em;background:white}.limits-card h3{margin:.6em 0 .5em;font-size:1em}.limits-card ul{display:grid;gap:.55em;padding-left:1.15em;margin:0;color:#4f6474;font-size:.76em;line-height:1.4}.limits-card.future{background:#f0faf5;border-color:#b9dfce}.team-grid{display:grid;grid-template-columns:1fr 1fr;gap:1em;align-content:center}.person{display:grid;grid-template-columns:4em 1fr;gap:.85em;align-items:center;padding:1.1em;border:1px solid var(--line);border-radius:1em;background:white}.avatar{display:grid;place-items:center;width:3.7em;height:3.7em;border-radius:1.1em;background:var(--navy);color:var(--mint);font-size:1em;font-weight:900}.person h3{margin:0;font-size:.98em}.person p{margin:.3em 0 0;color:var(--muted);font-size:.72em;line-height:1.35}.roles{display:grid;grid-template-columns:repeat(2,1fr);gap:.65em;margin-top:.8em}.role{padding:.65em .75em;border-radius:.7em;background:white;border:1px solid var(--line);font-size:.72em;line-height:1.35}.poster{display:grid;grid-template-columns:1fr .8fr;gap:1.1em;align-items:center;min-height:0;padding:1.2em;border-radius:1.2em;background:var(--navy);color:white}.poster h3{margin:0;color:var(--mint);font-size:1.4em}.poster .poster-sub{margin:.35em 0 1em;color:#d1dde5;font-size:.74em}.poster-flow{display:grid;gap:.45em}.poster-flow div{padding:.52em .7em;border:1px solid #ffffff2b;border-radius:.6em;background:#ffffff0b;font-size:.68em;line-height:1.3}.poster-flow b{color:var(--mint)}.poster-side{display:grid;gap:.6em}.poster-side div{padding:.75em;border:1px solid #ffffff2b;border-radius:.8em;background:#ffffff0b}.poster-side b{display:block;color:var(--orange);font-size:.75em}.poster-side span{display:block;margin-top:.28em;color:#d6e0e7;font-size:.68em;line-height:1.35}.refs{display:grid;gap:.65em;align-content:center}.ref{display:grid;grid-template-columns:2.2em 1fr;gap:.7em;padding:.7em .8em;border:1px solid var(--line);border-radius:.75em;background:white}.ref .rn{display:grid;place-items:center;width:2em;height:2em;border-radius:.65em;background:#e1f0fc;color:#2c668e;font-size:.7em;font-weight:900}.ref p{margin:0;font-size:.72em;line-height:1.42}.ref a{color:#2c668e;overflow-wrap:anywhere}.closing{place-items:center;text-align:center}.closing h2{font-size:clamp(44px,6cqw,96px)}.closing p{max-width:30em;margin:.8em auto;color:#c1d0dc;font-size:1em;line-height:1.5}.closing .mark{display:grid;place-items:center;width:3em;height:3em;margin:0 auto;border-radius:1em;background:var(--mint);color:var(--navy);font-size:1.1em;font-weight:950}
+    @media(max-width:700px){.controls{right:8px;bottom:8px}.hint{left:8px;bottom:14px}}
+  </style>
+<style>
+.slide{padding:4.5% 5.5% 4.2%;gap:3%;font-size:1.18cqw;background:#f7f9fc}.slide h2{font-size:2.65cqw;max-width:24em;line-height:1.12}.slide-head{align-items:start}.head-note{font-size:.78em;max-width:28%;line-height:1.5}.card,.issue,.alg-card,.field,.result-item,.person,.limits-card{box-shadow:0 5px 18px #10243a05;border-color:#e0e7ee;border-radius:.8em}.content{overflow:hidden}.slide-foot{font-size:.65em;padding-top:.65em;border-top:1px solid #dbe4ec}.dark .slide-foot{border-color:#ffffff20}.architecture{min-height:17em;gap:1.1em}.arch-box{padding:.9em}.arch-box h3{font-size:.86em}.arch-box p{font-size:.74em}.arch-arrow .label{display:none}.diagram-frame{overflow:hidden;height:100%}.diagram-frame>a{display:flex;height:100%;min-height:0;justify-content:center}.diagram-frame img{max-height:100%;max-width:100%;object-fit:contain}.flowchart-img{height:100%;width:auto}.stat-grid{grid-template-rows:1fr auto}.goal-cards{gap:1em}.goal{min-height:12em}.flow-step{min-height:10em}.controls{bottom:8px}.hint{bottom:14px;font-size:10px}.code-layout{display:grid;grid-template-columns:1.35fr 1fr;gap:1.4em;height:100%;align-items:center}.code-block{margin:0;background:#10243a;color:#d8f4e8;border-radius:1em;padding:1.3em;font: .83em/1.65 Consolas,monospace;white-space:pre-wrap}.code-copy p{font-size:.85em;line-height:1.6;color:#526778}.requirement-table{width:100%;border-collapse:collapse;background:white;font-size:.84em}.requirement-table th,.requirement-table td{text-align:left;padding:.8em 1em;border-bottom:1px solid #e2e8ef}.requirement-table th{background:#10243a;color:white}.poster-new{display:grid;grid-template-columns:1fr 1.1fr 1.1fr;gap:1em;height:100%;min-height:0}.poster-new>div{min-height:0;padding:.9em;border:1px solid #dce4ec;border-radius:1em;background:white}.poster-new img{width:100%;height:85%;object-fit:contain}.photo-slot{border:1px dashed #91a8b8;border-radius:.6em;padding:.7em;margin-top:.8em;font-size:.72em;color:#607588}.poster-new p{font-size:.76em;line-height:1.5}.poster-new h3{font-size:.95em}.cover{background:radial-gradient(ellipse at 80% 40%,#234d67,#10243a 65%)!important}
+</style><link rel="stylesheet" href="notebook-theme.css"><link rel="stylesheet" href="notebook-color.css"><link rel="stylesheet" href="notebook-refine.css"></head>
+<body>
+  <main class="viewport">
+    <div class="stage" id="stage" aria-label="Presentasi Smart Alert Bracelet">
+      <div class="progress"><i id="progress"></i></div>
+
+      <section class="slide dark cover" data-title="Smart Alert Bracelet">
+        <div>
+          <div class="kicker">IoT Development and Architecture · SATU University</div>
+          <h1>Smart Alert Bracelet</h1>
+          <p class="cover-sub">Prototipe gelang untuk mengenali indikasi gerakan jatuh, memeriksa detak jantung, dan mengirimkan peringatan darurat.</p>
+          <div class="cover-meta"><span>ESP32</span><span>MPU-6050</span><span>MAX30102</span><span>ThingSpeak</span></div>
+          <div class="cover-team"><div><strong>Aisyah Nur Fadilah</strong><small>2810011654</small></div><div><strong>Frisco Thioris</strong><small>2810010733</small></div></div>
+        </div>
+        <div class="cover-art"><div class="post-head"><span class="post-avatar">SA</span><div><b>Smart Alert Bracelet</b><small>IoT · Ringkasan rancangan</small></div></div><div class="post-thread"><p>Bagaimana jika pengguna terjatuh saat sendirian?</p><small>Pertanyaan awal proyek</small></div><div class="post-reply"><b>RANCANGAN KAMI</b>Periksa gerakan dan BPM, aktifkan alarm, lalu kirim informasi ke pendamping.</div><div class="post-tags"><span>ESP32 + ThingSpeak</span><span>SOS manual</span></div></div>
+        <footer class="slide-foot" style="position:absolute;left:7%;right:7%;bottom:3.2%"><span>Proyek Internet of Things · 2026</span><span class="section-name">Presentasi proyek</span></footer>
+      </section>
+
+      <section class="slide" data-title="Latar belakang">
+        <header class="slide-head"><div><div class="kicker">01 · Latar belakang</div><h2>Jatuh perlu ditangani dengan cepat</h2></div><p class="head-note">Gelang ini ditujukan sebagai alat bantu pemberi peringatan, bukan alat diagnosis atau pencegah jatuh.</p></header>
+        <div class="content editorial-problem">
+          <div class="problem-stat"><span class="stat-kicker">WHO · ESTIMASI 2023</span><strong>842<span>ribu</span></strong><p>kematian akibat jatuh di dunia.</p><div class="stat-secondary"><b>71%</b><span>dari kematian tersebut terjadi pada usia 60 tahun ke atas.</span></div><a href="https://www.who.int/en/news-room/fact-sheets/detail/falls" target="_blank" rel="noreferrer">Sumber: WHO · Falls ↗</a></div>
+          <div class="problem-story"><div class="story-lead">Saat seseorang jatuh dan tak mampu meminta pertolongan, <em>waktu menjadi masalah.</em></div><div class="story-line"><span>01</span><p>Insiden terjadi ketika pengguna sedang sendirian.</p></div><div class="story-line"><span>02</span><p>Gerakan mendadak juga bisa berasal dari aktivitas biasa.</p></div><div class="story-line"><span>03</span><p>Sistem perlu memeriksa lebih dari satu sinyal sebelum meneruskan alarm otomatis.</p></div></div>
+          <p class="source-note">WHO mencatat kematian akibat jatuh; angka ini bukan jumlah semua kejadian jatuh.</p>
+        </div>
+        <footer class="slide-foot"><span>Smart Alert Bracelet · Konteks masalah</span><span class="section-name">02 / 16</span></footer>
+      </section>
+
+      <section class="slide" data-title="Tujuan dan solusi">
+        <header class="slide-head"><div><div class="kicker">02 · Tujuan</div><h2>Memeriksa dua jenis sinyal sebelum mengirim alarm</h2></div><p class="head-note">Gerakan menjadi pemicu pemeriksaan; detak jantung menjadi pertimbangan lanjutan sesuai aturan prototipe.</p></header>
+        <div class="content objective-editorial"><div class="objective-quote">Gelang membaca gerak lebih dulu, lalu memeriksa BPM sebelum alarm otomatis diteruskan.</div><div class="objective-rail"><article><span>01 / BACA</span><h3>Gerakan</h3><p>MPU-6050 memberi indikasi perubahan gerak.</p></article><article><span>02 / TINJAU</span><h3>Detak jantung</h3><p>MAX30102 direncanakan membaca BPM setelah indikasi gerak.</p></article><article><span>03 / RESPONS</span><h3>Alarm lokal</h3><p>LED dan buzzer menyala; tombol Cancel dapat membatalkannya.</p></article><article><span>04 / HUBUNGKAN</span><h3>Cloud</h3><p>ESP32 mengirim status dan data ke ThingSpeak.</p></article></div><p class="objective-note">Ruang lingkup: menguji alur sensor–alarm–cloud pada prototipe. Keberhasilan mendeteksi semua kejadian jatuh belum diklaim.</p></div>
+        <footer class="slide-foot"><span>Tujuan dan ruang lingkup</span><span class="section-name">03 / 16</span></footer>
+      </section>
+
+      <section class="slide" data-title="Alur penggunaan">
+        <header class="slide-head"><div><div class="kicker">03 · Cara kerja</div><h2>Dua jalur peringatan: otomatis dan SOS manual</h2></div><p class="head-note">Saat perangkat aktif, pemeriksaan otomatis berulang. Tombol SOS dapat memulai alarm manual secara terpisah.</p></header>
+        <div class="content sequence-editorial"><div class="sequence-auto"><div class="sequence-label">JALUR OTOMATIS <span>01—04</span></div><div class="sequence-steps"><article><b>01</b><h3>Pantau</h3><p>Baca gerakan selama perangkat aktif.</p></article><article><b>02</b><h3>Tunggu</h3><p>Setelah indikasi gerak, tunggu 4 detik.</p></article><article><b>03</b><h3>Periksa</h3><p>Baca BPM dan pastikan sinyal valid.</p></article><article><b>04</b><h3>Respons</h3><p>Jika di luar acuan, aktifkan buzzer dan timer.</p></article></div><div class="sequence-result">Tidak dibatalkan → kirim alarm ke ThingSpeak → notifikasi pendamping</div></div><aside class="sequence-sos"><span>JALUR LANGSUNG</span><strong>SOS manual</strong><p>Tahan tombol ≥2 detik untuk mengirim status SOS.</p><small>Jalur tombol terpisah dari pemeriksaan sensor.</small><div aria-hidden="true">SOS&nbsp; ↗</div></aside></div>
+        <footer class="slide-foot"><span>Alur tingkat tinggi; detail keputusan di slide berikutnya</span><span class="section-name">04 / 16</span></footer>
+      </section>
+
+      <section class="slide" data-title="Arsitektur sistem">
+        <header class="slide-head"><div><div class="kicker">04 · Arsitektur sistem</div><h2>Arsitektur Smart Alert Bracelet</h2></div><p class="head-note">ESP32 menghubungkan sensor, alarm lokal, dan ThingSpeak.</p></header>
+        <div class="content architecture-figure-layout">
+          <figure class="architecture-figure"><a href="diagrams/Arsitektur%20Smart%20Alert%20Bracelet.jpeg" target="_blank" rel="noreferrer"><img src="diagrams/Arsitektur%20Smart%20Alert%20Bracelet.jpeg" alt="Diagram arsitektur sistem: sensor dan input gelang terhubung ke ESP32, ThingSpeak Cloud, aktuator lokal, dan penerima notifikasi."></a><figcaption>Klik diagram untuk membuka ukuran penuh.</figcaption></figure>
+          <aside class="architecture-notes"><h3>Fungsi dalam sistem</h3><article><span>PUSAT KENDALI · ESP32</span><p>Mengolah data MPU-6050 dan tombol. MAX30102 untuk BPM serta GPS adalah bagian rancangan yang belum terpasang fisik.</p></article><article><span>KOMUNIKASI · WI-FI</span><p>ESP32 mengirim status, BPM, dan koordinat ke kanal ThingSpeak untuk disimpan dan dilihat di dashboard.</p></article><article><span>RESPONS · LOKAL &amp; JARAK JAUH</span><p>LED dan buzzer memberi alarm di gelang. ThingSpeak Alerts/ThingHTTP dapat meneruskan notifikasi ke pendamping setelah dikonfigurasi.</p></article><p class="architecture-caveat"><b>Status prototipe:</b> simulasi memakai potensiometer sebagai pengganti BPM dan koordinat GPS dummy. Perangkat wearable fisik belum diuji.</p></aside>
+        </div>
+        <footer class="slide-foot"><span>Arsitektur menjelaskan susunan dan koneksi; flowchart berikutnya menjelaskan urutan proses.</span><span class="section-name">05 / 19</span></footer>
+      </section>
+
+      <section class="slide" data-title="Flowchart sistem">
+        <header class="slide-head"><div><div class="kicker">05 · Flowchart</div><h2>Alur keputusan sistem</h2></div><p class="head-note">Diagram swimlane memisahkan tindakan pengguna, proses gelang, cloud, dan aplikasi. Klik diagram untuk membuka ukuran penuh.</p></header>
+        <div class="content diagram-frame"><a href="diagrams/Flowchart%20Smart%20Alert%20Bracelet.png" target="_blank" rel="noreferrer"><img class="flowchart-img" src="diagrams/Flowchart%20Smart%20Alert%20Bracelet.png" alt="Flowchart swimlane Smart Alert Bracelet"></a></div>
+        <footer class="slide-foot"><span>Diagram tim · pembacaan sinyal tidak valid mengulang pemeriksaan.</span><span class="section-name">06 / 16</span></footer>
+      </section>
+
+      <section class="slide" data-title="Aturan keputusan">
+        <header class="slide-head"><div><div class="kicker">06 · Aturan simulasi</div><h2>Kapan alarm otomatis aktif?</h2></div><p class="head-note">Ambang ini berasal dari program simulasi; bukan batas medis.</p></header>
+        <div class="content decision-layout">
+          <div class="decision-flow">
+            <article class="decision-stage"><span class="decision-index">01</span><p class="decision-label">GERAK TERINDIKASI</p><strong>&lt;3 / &gt;20</strong><small>m/s² resultan</small><p>Di luar rentang, lanjutkan pemeriksaan.</p></article>
+            <article class="decision-stage"><span class="decision-index">02</span><p class="decision-label">JEDA</p><strong>4 <small>detik</small></strong><p>Tunggu sebelum membaca BPM.</p></article>
+            <article class="decision-stage"><span class="decision-index">03</span><p class="decision-label">VALIDASI BPM</p><strong>Valid?</strong><p>Sinyal tidak valid dibaca ulang.</p></article>
+            <article class="decision-stage decision-alarm"><span class="decision-index">04</span><p class="decision-label">KEPUTUSAN</p><strong>&lt;50 / &gt;120</strong><small>BPM</small><p>Di luar rentang: timer + buzzer. 50–120 tidak memicu alarm otomatis.</p></article>
+          </div>
+          <div class="decision-bottom"><p class="decision-button"><span>TOMBOL</span><b>&lt;2 detik</b> Cancel alarm <i>/</i> <b>≥2 detik</b> SOS manual</p><p class="decision-caveat">BPM saja tidak memastikan seseorang pingsan atau aman. Ambang perlu divalidasi sebelum uji fisik.</p></div>
+        </div>
+        <footer class="slide-foot"><span>Jalur SOS manual terpisah dari deteksi otomatis.</span><span class="section-name">07 / 16</span></footer>
+      </section>
+
+<section class="slide" data-title="Kebutuhan sistem">
+<header class="slide-head"><div><div class="kicker">07 · Kebutuhan sistem</div><h2>Komponen dipilih sesuai perannya</h2></div><p class="head-note">Perangkat keras, perangkat lunak, dan layanan cloud.</p></header>
+<div class="content requirements-content"><table class="requirement-table"><thead><tr><th scope="col">Kategori</th><th scope="col">Komponen</th><th scope="col">Fungsi</th></tr></thead><tbody><tr><td>Pengendali</td><td>ESP32 + Wi-Fi</td><td>Mengolah data dan mengirim status</td></tr><tr><td>Sensor</td><td>MPU-6050 / MAX30102</td><td>Membaca gerak dan detak jantung</td></tr><tr><td>Kontrol &amp; aktuator</td><td>Tombol / buzzer / LED</td><td>SOS, Cancel, dan peringatan lokal</td></tr><tr><td>Daya &amp; lokasi</td><td>Li-Po + TP4056 / GPS (rencana)</td><td>Sumber daya dan posisi perangkat</td></tr><tr><td>Pengembangan</td><td>Arduino/C++ / Wokwi</td><td>Pemrograman dan simulasi rangkaian</td></tr><tr><td>Cloud &amp; aplikasi</td><td>ThingSpeak / dashboard / Telegram</td><td>Pencatatan, pemantauan, dan rencana notifikasi</td></tr></tbody></table></div>
+<footer class="slide-foot"><span>MAX30102, GPS, dan daya fisik masih memerlukan integrasi.</span><span class="section-name"></span></footer></section>      <section class="slide" data-title="Perangkat keras dan skematik">
+        <header class="slide-head"><div><div class="kicker">08 · Perangkat keras</div><h2>Skematik rangkaian (Wokwi)</h2></div><p class="head-note">ESP32 membaca input dan mengendalikan alarm lokal.</p></header>
+        <div class="content schematic-only">
+          <aside class="schematic-side schematic-left" aria-label="Input dan kontrol"><div class="schematic-callout"><span>SENSOR GERAK</span><b>MPU-6050</b><small>Akselerometer + giroskop</small></div><div class="schematic-callout"><span>KONTROL MANUAL</span><b>Tombol</b><small>SOS / Cancel</small></div></aside>
+          <a class="schematic-image" href="diagrams/Skematik%20Smart%20Alert%20Bracelet.png" target="_blank" rel="noreferrer"><img class="schematic" src="diagrams/Skematik%20Smart%20Alert%20Bracelet.png" alt="Skematik rangkaian simulasi Smart Alert Bracelet di Wokwi"></a>
+          <aside class="schematic-side schematic-right" aria-label="Komponen simulasi dan keluaran"><div class="schematic-callout"><span>SIMULASI BPM</span><b>Potensiometer</b><small>Pengganti MAX30102</small></div><div class="schematic-callout"><span>DUMMY LOKASI</span><b>HC-SR04</b><small>Bukan modul GPS</small></div><div class="schematic-callout"><span>ALARM LOKAL</span><b>Buzzer + LED</b><small>Suara dan indikator</small></div></aside>
+        </div>
+        <footer class="slide-foot"><span>Klik skematik untuk membuka ukuran penuh.</span><span class="section-name">08 / 19</span></footer>
+      </section>
+
+      <section class="slide" data-title="Perangkat lunak dan data">
+        <header class="slide-head"><div><div class="kicker">09 · Perangkat lunak &amp; cloud</div><h2>Data pemantauan di ThingSpeak</h2></div><p class="head-note">Firmware membaca sensor, lalu mengirim pembaruan berkala.</p></header>
+        <div class="content cloud-data-layout">
+          <div class="data-route"><div class="route-endpoint"><span>PERANGKAT</span><strong>ESP32</strong><p>Membaca sensor dan tombol<br>Menjalankan logika alarm</p></div><div class="route-connector"><span>Wi-Fi / HTTP · sekitar 20 detik</span><b>→</b></div><div class="route-endpoint cloud"><span>CLOUD</span><strong>ThingSpeak</strong><p>Menyimpan data kanal<br>Menampilkan dashboard</p></div></div>
+          <section class="channel-map"><div class="channel-heading"><h3>Field yang dikirim</h3><span>Struktur ThingSpeak</span></div><div class="field-strip"><div><span>FIELD 1</span><b>Status alarm</b></div><div><span>FIELD 2</span><b>BPM</b></div><div><span>FIELD 3</span><b>Baterai*</b></div><div><span>FIELD 4</span><b>Latitude*</b></div><div><span>FIELD 5</span><b>Longitude*</b></div></div></section>
+          <p class="cloud-note"><b>Catatan:</b> koordinat masih dummy; pengiriman Field 3 perlu diverifikasi. Alerts/ThingHTTP/Telegram memerlukan konfigurasi. Jangan publikasikan API key.</p>
+        </div>
+        <footer class="slide-foot"><span>Alur cloud ini berbeda dari logika deteksi yang dijelaskan pada flowchart.</span><span class="section-name">10 / 19</span></footer>
+      </section>
+
+<section class="slide core-code-slide" data-title="Kode inti deteksi gerak">
+<header class="slide-head"><div><div class="kicker">Program inti · 1 dari 3</div><h2>MPU-6050 mengenali indikasi gerak jatuh</h2></div><p class="head-note">Akselerasi tiga sumbu diringkas menjadi satu nilai resultan.</p></header>
+<div class="content code-layout"><pre class="code-block">constexpr float ACCEL_HIGH = 20.0;
+constexpr float ACCEL_LOW = 3.0;
+constexpr unsigned long STABILIZE_MS = 4000;
+
+if (!mpu.begin()) {
+  Serial.println("MPU-6050 belum aktif");
+}
+mpu.setAccelerometerRange(MPU6050_RANGE_8_G);
+mpu.setFilterBandwidth(MPU6050_BAND_21_HZ);
+
+mpu.getEvent(&amp;a, &amp;g, &amp;temp);
+float totalAccel = sqrt(
+  sq(a.acceleration.x) +
+  sq(a.acceleration.y) +
+  sq(a.acceleration.z)
+);
+if (totalAccel &gt; ACCEL_HIGH || totalAccel &lt; ACCEL_LOW) {
+  delay(STABILIZE_MS);
+  // lanjutkan ke pemeriksaan BPM
+}</pre><aside class="code-copy"><div class="code-note-heading"><span class="code-note-number">01</span><div><span class="code-note-kicker">SENSOR GERAK</span><h3>MPU-6050</h3></div></div><p class="code-note-lead">Gerak melewati ambang menjadi indikasi awal, bukan konfirmasi jatuh.</p><dl class="code-facts"><div><dt>Bus</dt><dd>I²C · SDA 21 / SCL 22</dd></div><div><dt>Ambang</dt><dd>&gt;20,0 atau &lt;3,0 m/s²</dd></div><div><dt>Jeda</dt><dd>4 detik sebelum validasi BPM</dd></div></dl></aside></div>
+<footer class="slide-foot"><span>Cuplikan logika poin 1 pada laporan · ambang perlu diuji dan dikalibrasi.</span><span class="section-name"></span></footer></section>
+<section class="slide core-code-slide" data-title="Kode inti simulasi BPM">
+<header class="slide-head"><div><div class="kicker">Program inti · 2 dari 3</div><h2>Potensiometer mensimulasikan nilai BPM</h2></div><p class="head-note">Input analog menggantikan sensor MAX30102 pada simulasi Wokwi.</p></header>
+<div class="content code-layout"><pre class="code-block">constexpr int PIN_BPM = 34;
+
+int rawBpm = analogRead(PIN_BPM);
+int bpm = map(rawBpm, 0, 4095, 40, 140);
+
+if (bpm &lt; 50 || bpm &gt; 120) {
+  statusCode = 1;  // darurat otomatis
+  setAlarm(true);
+}</pre><aside class="code-copy"><div class="code-note-heading"><span class="code-note-number">02</span><div><span class="code-note-kicker">INPUT DUMMY · ADC1</span><h3>Simulasi BPM</h3></div></div><p class="code-note-lead">Potensiometer menggantikan MAX30102 di simulator; bukan alat ukur denyut sungguhan.</p><dl class="code-facts"><div><dt>Pin</dt><dd>GPIO 34</dd></div><div><dt>Pemetaan</dt><dd>ADC 0–4095 → 40–140 BPM</dd></div><div><dt>Acuan</dt><dd>50–120 BPM · di luar rentang: status 1</dd></div></dl></aside></div>
+<footer class="slide-foot"><span>Cuplikan logika poin 2 pada laporan · MAX30102 belum dipakai pada simulator.</span><span class="section-name"></span></footer></section>
+<section class="slide core-code-slide" data-title="Kode inti tombol">
+<header class="slide-head"><div><div class="kicker">Program inti · 3 dari 3</div><h2>Satu tombol untuk Cancel dan SOS</h2></div><p class="head-note">Durasi tekan membedakan pembatalan singkat dan permintaan bantuan.</p></header>
+<div class="content code-layout"><pre class="code-block">constexpr int PIN_BUTTON = 32;
+pinMode(PIN_BUTTON, INPUT_PULLUP);
+
+if (digitalRead(PIN_BUTTON) == LOW) {
+  unsigned long pressedAt = millis();
+  while (digitalRead(PIN_BUTTON) == LOW) {
+    // tunggu tombol dilepas
+  }
+
+  if (millis() - pressedAt &gt;= 2000) {
+    statusCode = 2;  // SOS manual
+  } else {
+    statusCode = 0;  // cancel / normal
+    setAlarm(false);
+  }
+}</pre><aside class="code-copy"><div class="code-note-heading"><span class="code-note-number">03</span><div><span class="code-note-kicker">KONTROL MANUAL</span><h3>Tombol GPIO 32</h3></div></div><p class="code-note-lead">Input <b>INPUT_PULLUP</b> aktif LOW saat tombol ditekan.</p><dl class="code-facts"><div><dt>Tekan &lt;2 dtk</dt><dd>Cancel · status 0</dd></div><div><dt>Tahan ≥2 dtk</dt><dd>SOS manual · status 2</dd></div><div><dt>Pengiriman</dt><dd>Dijelaskan pada bagian cloud</dd></div></dl></aside></div>
+<footer class="slide-foot"><span>Cuplikan logika poin 3 pada laporan · pengiriman cloud tidak ditampilkan sebagai kode inti di sini.</span><span class="section-name"></span></footer></section>      <section class="slide" data-title="Output dashboard">
+        <header class="slide-head"><div><div class="kicker">12 · Output</div><h2>Data divisualisasikan sebagai grafik kanal</h2></div><p class="head-note">Cuplikan berikut adalah bukti tampilan dashboard ThingSpeak dari laporan proyek.</p></header>
+        <div class="content diagram-frame"><img class="dashboard" src="diagrams/Output%20Smart%20Alert%20Bracelet.png" alt="Dashboard grafik ThingSpeak untuk status, BPM, baterai, latitude, dan longitude"></div>
+        <footer class="slide-foot"><span>Status · BPM · baterai · koordinat</span><span class="section-name">10 / 16</span></footer>
+      </section>
+
+      <section class="slide" data-title="Hasil prototipe">
+        <header class="slide-head"><div><div class="kicker">13 · Hasil simulasi</div><h2>Prototipe berjalan di Wokwi</h2></div><p class="head-note">Bukti saat ini mencakup rangkaian, respons alarm, dan pengiriman data.</p></header>
+        <div class="content result-exhibit">
+          <div class="result-evidence">
+            <div class="result-ledger">
+              <article class="result-row"><span class="result-number">01</span><div><h3>Rangkaian</h3><p>ESP32 terhubung dengan MPU-6050, tombol, LED, buzzer, dan komponen simulasi BPM/lokasi.</p></div></article>
+              <article class="result-row"><span class="result-number">02</span><div><h3>Respons lokal</h3><p>Firmware menyalakan alarm dan menerima aksi tombol Cancel atau SOS.</p></div></article>
+              <article class="result-row"><span class="result-number">03</span><div><h3>Data cloud</h3><p>Status, BPM, dan koordinat simulasi tampil pada kanal ThingSpeak.</p></div></article>
+            </div>
+            <p class="result-claim"><b>Batas bukti</b><span>Pengujian dilakukan pada simulator; gelang fisik belum diuji.</span></p>
+          </div>
+          <figure class="result-figure"><img src="diagrams/Skematik%20Smart%20Alert%20Bracelet.png" alt="Rangkaian simulasi Smart Alert Bracelet di Wokwi"><figcaption><b>FIG. 01</b><span>Rangkaian prototipe pada Wokwi</span></figcaption></figure>
+        </div>
+        <footer class="slide-foot"><span>Hasil simulasi adalah proof of concept, bukan validasi medis atau uji lapangan.</span><span class="section-name"></span></footer>
+      </section>
+
+      <section class="slide" data-title="Keterbatasan dan pengembangan">
+        <header class="slide-head"><div><div class="kicker">14 · Evaluasi</div><h2>Dari keterbatasan ke rencana pengujian</h2></div><p class="head-note">Setiap risiko dipasangkan dengan langkah verifikasi yang relevan.</p></header>
+        <div class="content limits-content">
+          <table class="requirement-table">
+            <thead><tr><th scope="col">Bagian</th><th scope="col">Keterbatasan</th><th scope="col">Validasi berikutnya</th></tr></thead>
+            <tbody>
+              <tr><td>Perangkat</td><td>BPM, GPS, dan baterai masih disimulasikan atau belum dipasang fisik.</td><td>Rakit versi fisik dan verifikasi pembacaan sensor saat perangkat dikenakan.</td></tr>
+              <tr><td>Ambang</td><td>Ambang gerak dan rentang BPM belum tervalidasi untuk berbagai usia dan kondisi.</td><td>Tinjau kriteria bersama pembimbing/tenaga kesehatan, lalu uji pada kondisi terkontrol.</td></tr>
+              <tr><td>Deteksi</td><td>Gerakan biasa dapat memicu indikasi; BPM normal bisa menahan alarm otomatis.</td><td>Uji gerak harian, skenario jatuh, sinyal tidak valid, serta fungsi Cancel dan SOS.</td></tr>
+              <tr><td>Konektivitas</td><td>Notifikasi jarak jauh bergantung pada Wi-Fi dan konfigurasi cloud.</td><td>Ukur keberhasilan dan jeda pengiriman, daya baterai, serta dampak koneksi terputus.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <footer class="slide-foot"><span>Prototipe memberi peringatan; bukan pengganti bantuan atau diagnosis medis.</span><span class="section-name">12 / 16</span></footer>
+      </section>
+
+      <section class="slide" data-title="Pembagian tugas">
+        <header class="slide-head"><div><div class="kicker">15 · Tim</div><h2>Tahap pengerjaan dan pembagian tugas</h2></div><p class="head-note">Sesuai rincian pada laporan proyek.</p></header>
+        <div class="content">
+          <table class="requirement-table task-table">
+            <thead><tr><th scope="col">No</th><th scope="col">Tahap Pengerjaan</th><th scope="col">Dikerjakan Oleh</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Menentukan Ide</td><td>Aisyah, Frisco</td></tr>
+              <tr><td>2</td><td>Mengumpulkan Data</td><td>Aisyah, Frisco</td></tr>
+              <tr><td>3</td><td>Analisis Requirement</td><td>Aisyah, Frisco</td></tr>
+              <tr><td>4</td><td>Merancang Flowchart</td><td>Aisyah</td></tr>
+              <tr><td>5</td><td>Merancang Arsitektur</td><td>Aisyah</td></tr>
+              <tr><td>6</td><td>Pembuatan Skematik dan Kode Program</td><td>Frisco</td></tr>
+              <tr><td>7</td><td>Desain Infografis</td><td>Frisco</td></tr>
+              <tr><td>8</td><td>Desain Presentasi</td><td>Aisyah</td></tr>
+              <tr><td>9</td><td>Laporan</td><td>Frisco</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <footer class="slide-foot"><span>SATU University · IoT Development and Architecture</span><span class="section-name">13 / 16</span></footer>
+      </section>
+
+      <section class="slide" data-title="Infografis ringkas">
+<header class="slide-head"><div><div class="kicker">16 · Infografis proyek</div><h2>Smart Alert Bracelet</h2></div><p class="head-note">Gelang IoT untuk memantau indikasi jatuh dan mengirim peringatan.</p></header>
+<div class="content poster-new"><div><h3>Gerak → BPM → alarm</h3><p>ESP32 memeriksa gerakan dan detak jantung. Alarm dapat dibatalkan; SOS manual menyediakan jalur permintaan bantuan.</p><p><b>Aisyah Nur Fadilah</b><br>2810011654</p><div class="photo-slot">Foto Aisyah belum tersedia</div><p style="margin-top:1em"><b>Frisco Thioris</b><br>2810010733</p><div class="photo-slot">Foto Frisco belum tersedia</div></div><div><h3>Flowchart</h3><img src="diagrams/Flowchart%20Smart%20Alert%20Bracelet.png" alt="Flowchart proyek"></div><div><h3>Skematik</h3><img src="diagrams/Skematik%20Smart%20Alert%20Bracelet.png" alt="Skematik proyek"></div></div>
+<footer class="slide-foot"><span>Foto anggota perlu dilengkapi sebelum pengumpulan.</span><span class="section-name"></span></footer></section>
+
+      <section class="slide" data-title="Referensi">
+        <header class="slide-head"><div><div class="kicker">17 · Referensi</div><h2>Sumber dan dokumen proyek</h2></div><p class="head-note">Gunakan sumber ini saat menjelaskan data latar belakang dan rancangan sistem.</p></header>
+        <div class="content refs">
+          <article class="ref"><span class="rn">1</span><p>World Health Organization. <i>Falls</i>. Global Health Estimates 2023; halaman diperbarui 21 Oktober 2026. <a href="https://www.who.int/en/news-room/fact-sheets/detail/falls" target="_blank" rel="noreferrer">WHO — Falls</a></p></article>
+          <article class="ref"><span class="rn">2</span><p>Putra et al. “Design of an Intelligent Monitoring System Based on Internet of Things (IoT) with Random Forest Regression Algorithm for Height Detection in Cherry Tomato Plants.” <i>MALCOM</i>, 2025. <a href="https://doi.org/10.57152/malcom.v5i1.1612" target="_blank" rel="noreferrer">doi:10.57152/malcom.v5i1.1612</a></p></article>
+          <article class="ref"><span class="rn">3</span><p>Dokumen laporan final, <i>SMART ALERT BRACELET</i> (1). SATU University, 2026; serta <i>assignment-brief.pptx</i>.</p></article>
+          <article class="ref"><span class="rn">4</span><p>MathWorks. ThingSpeak Documentation — channel data, REST API, and alerts. <a href="https://www.mathworks.com/help/thingspeak/" target="_blank" rel="noreferrer">ThingSpeak documentation</a></p></article>
+        </div>
+        <footer class="slide-foot"><span>Tautan sumber dibuka melalui browser saat presentasi.</span><span class="section-name">15 / 16</span></footer>
+      </section>
+
+      <section class="slide dark closing" data-title="Penutup">
+        <div><div class="mark">SA</div><div class="kicker" style="justify-content:center;margin-top:1.25em">Smart Alert Bracelet</div><h2>Terima kasih</h2><p>Diskusi dan tanya jawab</p><div class="cover-team" style="justify-content:center"><div><strong>Aisyah Nur Fadilah</strong><small>2810011654</small></div><div><strong>Frisco Thioris</strong><small>2810010733</small></div></div></div>
+        <footer class="slide-foot" style="position:absolute;left:6%;right:6%;bottom:3.2%"><span>SATU University · 2026</span><span class="section-name">16 / 16</span></footer>
+      </section>
+    </div>
+  </main>
+  <div class="hint" aria-hidden="true">← → navigasi · Space / Page Up/Down · Home/End · F layar penuh · Ctrl+P PDF</div>
+  <div class="controls" aria-label="Kontrol presentasi"><button id="prev" type="button" aria-label="Slide sebelumnya" title="Sebelumnya">←</button><span class="counter" id="counter" aria-live="polite">01 / 19</span><button id="next" type="button" aria-label="Slide berikutnya" title="Berikutnya">→</button><button id="fullscreen" type="button" aria-label="Layar penuh" title="Layar penuh">⛶</button></div>
+  <div class="sr-only" id="announcer" aria-live="polite"></div>
+  <script>
+    (()=>{const slides=[...document.querySelectorAll('.slide')],counter=document.getElementById('counter'),progress=document.getElementById('progress'),announcer=document.getElementById('announcer'),previous=document.getElementById('prev'),next=document.getElementById('next'),fullscreen=document.getElementById('fullscreen');let index=0;function showSlide(n){index=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,i)=>{const active=i===index;s.hidden=!active;s.setAttribute('aria-hidden',String(!active))});counter.textContent=`${String(index+1).padStart(2,'0')} / ${String(slides.length).padStart(2,'0')}`;progress.style.width=`${(index+1)/slides.length*100}%`;announcer.textContent=`Slide ${index+1} dari ${slides.length}: ${slides[index].dataset.title}`;previous.disabled=index===0;next.disabled=index===slides.length-1;document.title=`${slides[index].dataset.title} — Smart Alert Bracelet`}previous.addEventListener('click',()=>showSlide(index-1));next.addEventListener('click',()=>showSlide(index+1));fullscreen.addEventListener('click',async()=>{try{if(!document.fullscreenElement)await document.documentElement.requestFullscreen();else await document.exitFullscreen()}catch(_){announcer.textContent='Mode layar penuh tidak tersedia di browser ini.'}});window.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey)return;if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();showSlide(index+1)}else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();showSlide(index-1)}else if(e.key==='Home'){e.preventDefault();showSlide(0)}else if(e.key==='End'){e.preventDefault();showSlide(slides.length-1)}else if(e.key.toLowerCase()==='f')fullscreen.click()});let x=null;const stage=document.getElementById('stage');stage.addEventListener('touchstart',e=>{x=e.changedTouches[0].clientX},{passive:true});stage.addEventListener('touchend',e=>{if(x===null)return;const d=e.changedTouches[0].clientX-x;if(Math.abs(d)>55)showSlide(index+(d<0?1:-1));x=null},{passive:true});slides.forEach((s,i)=>{const foot=s.querySelector(".section-name");if(foot)foot.textContent=String(i+1).padStart(2,"0")+" / "+slides.length;});showSlide(0)})();
+  </script>
+<script>(()=>{const slides=[...document.querySelectorAll('.slide')];const picker=document.createElement('select');picker.className='slide-picker';picker.setAttribute('aria-label','Pilih slide');slides.forEach((s,i)=>picker.add(new Option(String(i+1).padStart(2,'0')+' · '+s.dataset.title,i)));document.querySelector('.controls').insertBefore(picker,document.querySelector('#fullscreen'));picker.onchange=()=>{const current=slides.findIndex(s=>!s.hidden);const delta=Number(picker.value)-current;for(let n=0;n<Math.abs(delta);n++)document.querySelector(delta>0?'#next':'#prev').click()};new MutationObserver(()=>{picker.value=slides.findIndex(s=>!s.hidden)}).observe(document.querySelector('#stage'),{subtree:true,attributes:true,attributeFilter:['hidden']});})();</script></body>
+</html>
