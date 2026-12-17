@@ -1,6 +1,6 @@
 # Smart Alert Bracelet
 
-**[Buka presentasi HTML](presentasi-smart-alert.html)** — navigasi slide dengan tombol panah, Space, atau layar penuh.
+**[Buka presentasi HTML](index.html)** — navigasi slide dengan tombol panah, Space, atau layar penuh.
 
 ![Asset Smart Alert Bracelet transparan untuk slide](prototype-gelang.png)
 
