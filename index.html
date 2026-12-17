@@ -168,7 +168,6 @@ mpu.setAccelerometerRange(MPU6050_RANGE_8_G);
 mpu.setFilterBandwidth(MPU6050_BAND_21_HZ);
 
 
-// Membaca data akselerometer
 sensors_event_t a, g, temp;
 mpu.getEvent(&a, &g, &temp);
 
