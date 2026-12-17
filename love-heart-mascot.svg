@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-labelledby="title description">
+  <title id="title">Maskot hati Smart Alert Bracelet</title>
+  <desc id="description">Maskot berbentuk hati pink dengan wajah ramah, pipi merona, tangan, dan kaki mungil.</desc>
+  <defs>
+    <linearGradient id="heart" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb5cc"/>
+      <stop offset=".52" stop-color="#f27ea2"/>
+      <stop offset="1" stop-color="#d94f7e"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-35%" y="-30%" width="170%" height="175%">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#9d3e60" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <ellipse cx="120" cy="221" rx="63" ry="9" fill="#b94a70" opacity=".12"/>
+
+  <g fill="none" stroke="#cf5279" stroke-linecap="round" stroke-linejoin="round" stroke-width="10">
+    <path d="M56 133c-18 7-25 17-22 28 2 7 9 10 16 6l12-9"/>
+    <path d="M183 131c17 3 26 12 24 23-1 8-8 12-15 9l-13-7"/>
+  </g>
+  <g fill="#f58aaa" stroke="#cf5279" stroke-width="3">
+    <circle cx="47" cy="164" r="8"/>
+    <circle cx="192" cy="158" r="8"/>
+  </g>
+  <g fill="none" stroke="#bd476d" stroke-linecap="round" stroke-width="11">
+    <path d="M94 184c-2 14-7 22-16 29"/>
+    <path d="M148 183c3 15 9 23 19 29"/>
+  </g>
+  <g fill="#f8a5bd" stroke="#bd476d" stroke-width="3">
+    <ellipse cx="72" cy="214" rx="15" ry="8" transform="rotate(-16 72 214)"/>
+    <ellipse cx="169" cy="214" rx="15" ry="8" transform="rotate(16 169 214)"/>
+  </g>
+
+  <path d="M120 197C99 179 41 140 31 96 23 61 43 34 75 31c21-2 36 9 45 27 11-22 29-31 50-27 34 6 52 33 42 68-11 41-65 81-92 98Z" fill="url(#heart)" stroke="#c94d74" stroke-width="4" stroke-linejoin="round" filter="url(#soft-shadow)"/>
+  <path d="M59 66c8-13 22-20 37-19" fill="none" stroke="#ffe8ef" stroke-linecap="round" stroke-width="7" opacity=".85"/>
+  <path d="M72 86c3-4 9-4 12 0" fill="none" stroke="#78384e" stroke-linecap="round" stroke-width="5"/>
+  <path d="M155 86c3-4 9-4 12 0" fill="none" stroke="#78384e" stroke-linecap="round" stroke-width="5"/>
+  <circle cx="69" cy="105" r="11" fill="#ffb5c8" opacity=".8"/>
+  <circle cx="173" cy="105" r="11" fill="#ffb5c8" opacity=".8"/>
+  <path d="M103 101c4 7 10 11 17 11s13-4 17-11" fill="none" stroke="#78384e" stroke-linecap="round" stroke-width="5"/>
+  <path d="M111 121c3 3 6 4 9 4s6-1 9-4" fill="none" stroke="#a83c62" stroke-linecap="round" stroke-width="3" opacity=".7"/>
+  <path d="m31 45 3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" fill="#f5a1b9"/>
+  <path d="m207 56 2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5Z" fill="#f5a1b9"/>
+</svg>
