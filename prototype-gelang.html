@@ -637,7 +637,7 @@
             <h2 id="simTitle">Coba alur perangkat</h2>
             <p>Simulasikan respons gelang dalam beberapa langkah.</p>
           </div>
-          <span class="connection">Siap</span>
+          <span class="connection">Mode demo</span>
         </div>
 
         <div class="status-card" id="statusCard" data-state="normal" role="status" aria-live="polite">
@@ -766,8 +766,8 @@
       statusTitle.textContent = title;
       statusMessage.textContent = message;
       statusTime.textContent = time;
-      fallButton.disabled = nextState === "countdown";
-      sosButton.disabled = nextState === "countdown";
+      fallButton.disabled = nextState !== "normal";
+      sosButton.disabled = nextState !== "normal";
       resetButton.hidden = nextState === "normal";
       countdown.classList.toggle("visible", nextState === "countdown");
     }

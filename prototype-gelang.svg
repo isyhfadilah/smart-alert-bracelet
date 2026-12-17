@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title description">
+  <title id="title">Smart Alert Bracelet</title>
+  <desc id="description">A pink wearable bracelet concept with a motion sensor, status light, and SOS button, isolated on a transparent background.</desc>
+  <defs>
+    <linearGradient id="strap" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8c7d8"/>
+      <stop offset=".34" stop-color="#eeabc2"/>
+      <stop offset=".72" stop-color="#db86a3"/>
+      <stop offset="1" stop-color="#c96d8d"/>
+    </linearGradient>
+    <linearGradient id="strapEdge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe8f0"/>
+      <stop offset="1" stop-color="#e79ab4"/>
+    </linearGradient>
+    <linearGradient id="case" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".52" stop-color="#fff9fb"/>
+      <stop offset="1" stop-color="#f3dbe4"/>
+    </linearGradient>
+    <linearGradient id="caseSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9b5c7"/>
+      <stop offset="1" stop-color="#c96f8e"/>
+    </linearGradient>
+    <linearGradient id="sensor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#57404a"/>
+      <stop offset="1" stop-color="#241a20"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#e7d4dc"/>
+    </linearGradient>
+    <filter id="bandShadow" x="-35%" y="-35%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#71384e" flood-opacity=".14"/>
+    </filter>
+    <filter id="caseShadow" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="13" flood-color="#71384e" flood-opacity=".25"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="624" cy="552" rx="280" ry="80" fill="#9f526d" opacity=".08" filter="url(#bandShadow)"/>
+
+  <g transform="rotate(-25 600 450)">
+    <ellipse cx="600" cy="450" rx="266" ry="174" fill="none" stroke="#a95473" stroke-width="60" opacity=".08" transform="translate(0 8)"/>
+    <ellipse cx="600" cy="450" rx="266" ry="174" fill="none" stroke="url(#strap)" stroke-width="58" filter="url(#bandShadow)"/>
+    <ellipse cx="600" cy="450" rx="266" ry="174" fill="none" stroke="url(#strapEdge)" stroke-width="4" opacity=".88"/>
+    <ellipse cx="600" cy="450" rx="266" ry="174" fill="none" stroke="#bd6684" stroke-width="1.5" opacity=".4"/>
+
+    <path d="M383 555c27 25 62 39 101 40" fill="none" stroke="#c66d8b" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>
+    <path d="M754 328c27 17 45 42 54 72" fill="none" stroke="#fff0f5" stroke-width="4" stroke-linecap="round" opacity=".86"/>
+
+    <rect x="550" y="620" width="108" height="15" rx="7.5" fill="#c56b89" opacity=".68"/>
+    <circle cx="566" cy="627.5" r="3.5" fill="#ffe5ee"/>
+    <circle cx="587" cy="627.5" r="3.5" fill="#ffe5ee"/>
+    <circle cx="608" cy="627.5" r="3.5" fill="#ffe5ee"/>
+    <circle cx="629" cy="627.5" r="3.5" fill="#ffe5ee"/>
+    <circle cx="650" cy="627.5" r="3.5" fill="#ffe5ee"/>
+
+    <g transform="translate(-4 -167) translate(597 450) scale(.72) translate(-597 -450)" filter="url(#caseShadow)">
+      <rect x="455" y="505" width="46" height="62" rx="14" fill="url(#strap)" stroke="#ca7893" stroke-width="2"/>
+      <rect x="693" y="505" width="46" height="62" rx="14" fill="url(#strap)" stroke="#ca7893" stroke-width="2"/>
+      <rect x="423" y="377" width="354" height="177" rx="56" fill="url(#caseSide)" opacity=".8"/>
+      <rect x="414" y="362" width="366" height="177" rx="55" fill="url(#case)" stroke="#e4c4d0" stroke-width="3"/>
+      <path d="M450 379c44-23 248-24 289 1" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".95"/>
+
+      <rect x="439" y="389" width="91" height="123" rx="40" fill="#f3e5eb" stroke="#e6d1da" stroke-width="2"/>
+      <circle cx="484" cy="450" r="31" fill="url(#sensor)"/>
+      <circle cx="484" cy="450" r="19" fill="#f1cedb"/>
+      <circle cx="484" cy="450" r="10" fill="#fff5f8"/>
+      <circle cx="484" cy="450" r="4.5" fill="#c85f87"/>
+      <path d="M465 450h9l5-8 7 16 6-8h8" fill="none" stroke="#bf5b7f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <circle cx="735" cy="400" r="10" fill="url(#metal)" stroke="#dfc7d1" stroke-width="2"/>
+      <circle cx="735" cy="433" r="8" fill="#53a889"/>
+      <circle cx="735" cy="433" r="14" fill="none" stroke="#53a889" stroke-opacity=".2" stroke-width="4"/>
+
+      <rect x="686" y="464" width="62" height="47" rx="22" fill="#f6e5ec" stroke="#eccbd7" stroke-width="2"/>
+      <circle cx="717" cy="487" r="13" fill="#c85f87"/>
+      <path d="M717 480v14m-7-7h14" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+      <rect x="767" y="416" width="15" height="34" rx="7.5" fill="#dca2b7" stroke="#c97b97" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

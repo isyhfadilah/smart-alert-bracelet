@@ -4,6 +4,13 @@
 ~$*.xlsx
 *.tmp
 
+# Local secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
 # OS & editor files
 .DS_Store
 Thumbs.db

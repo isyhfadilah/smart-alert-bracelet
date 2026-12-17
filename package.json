@@ -1,0 +1,8 @@
+{
+  "name": "smart-alert-bracelet",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "commit": "bun scripts/auto-commit.ts"
+  }
+}
