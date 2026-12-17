@@ -23,9 +23,17 @@
     @media(max-width:700px){.controls{right:8px;bottom:8px}.hint{left:8px;bottom:14px}}
   </style>
   <style>
+    .kicker:after{display:inline-block;margin-left:.18em;color:#d96b8e;font-size:.78em;line-height:1;content:"♥"}
+    .cover .kicker:after{color:#c85f87}
+    .closing .kicker:after{color:#ffd2e0}
+    .cover-love-note{display:flex;align-items:center;gap:.45em;margin:.72em 0 0;color:#a34166;font-size:.86em;font-weight:650;letter-spacing:.01em}
+    .cover-love-note span{color:#c85f87;font-size:1.15em}
     .cover-device-art{position:relative;display:grid;place-items:center;min-width:0;height:100%;isolation:isolate}
     .cover-device-art:before{position:absolute;z-index:-1;width:70%;aspect-ratio:1;border:1px solid #c85f8724;border-radius:50%;background:radial-gradient(circle,#fff7fa 0,#fff7fa70 44%,transparent 72%);content:""}
     .cover-device-art img{width:145%;height:132%;max-width:none;object-fit:contain;filter:drop-shadow(0 22px 24px #512c3a24)}
+    .love-mascot{display:block;object-fit:contain}
+    .love-mascot-cover{position:absolute;left:5%;bottom:8%;z-index:2;width:20%;transform:rotate(-8deg)}
+    .closing-mascot{width:7.2em;height:7.2em;margin:0 auto .6em;filter:drop-shadow(0 10px 12px #4f102c35)}
     @media(max-width:700px){.cover-device-art img{width:125%;height:120%}}
     .result-figure{position:relative}
     .result-bracelet{position:absolute;z-index:2;right:.8em;bottom:3.05em;display:grid;width:26%;height:38%;grid-template-rows:minmax(0,1fr) auto;gap:.2em;overflow:hidden;padding:.42em .5em .48em;border:1px solid #e8b3c5;border-radius:.8em;background:#fff8fb;box-shadow:0 6px 20px #10243a20}
@@ -49,10 +57,11 @@
           <div class="kicker">IoT Development and Architecture · SATU University</div>
           <h1>Smart Alert Bracelet</h1>
           <p class="cover-sub">Prototipe gelang untuk mengenali indikasi gerakan jatuh, memeriksa detak jantung, dan mengirimkan peringatan darurat.</p>
+          <p class="cover-love-note"><span aria-hidden="true">♥</span> Dirancang dengan kasih untuk menjaga kakek dan nenek.</p>
           <div class="cover-meta"><span>ESP32</span><span>MPU-6050</span><span>MAX30102</span><span>ThingSpeak</span></div>
           <div class="cover-team"><div><strong>Aisyah Nur Fadilah</strong><small>2810011654</small></div><div><strong>Frisco Thioris</strong><small>2810010733</small></div></div>
         </div>
-        <div class="cover-device-art"><img src="prototype-gelang.png" alt="Asset gelang Smart Alert Bracelet berwarna pink dengan pod sensor kecil tanpa layar"></div>
+        <div class="cover-device-art"><img src="prototype-gelang.png" alt="Asset gelang Smart Alert Bracelet berwarna pink dengan pod sensor kecil tanpa layar"><img class="love-mascot love-mascot-cover" src="love-heart-mascot.svg" alt="" aria-hidden="true"></div>
         <footer class="slide-foot" style="position:absolute;left:7%;right:7%;bottom:3.2%"><span>Proyek Internet of Things · 2026</span><span class="section-name">Presentasi proyek</span></footer>
       </section>
 
@@ -266,7 +275,7 @@ if (digitalRead(PIN_BUTTON) == LOW) {
       </section>
 
       <section class="slide dark closing" data-title="Penutup">
-        <div><div class="mark">SA</div><div class="kicker" style="justify-content:center;margin-top:1.25em">Smart Alert Bracelet</div><h2>Terima kasih</h2><p>Diskusi dan tanya jawab</p><div class="cover-team" style="justify-content:center"><div><strong>Aisyah Nur Fadilah</strong><small>2810011654</small></div><div><strong>Frisco Thioris</strong><small>2810010733</small></div></div></div>
+        <div><img class="love-mascot closing-mascot" src="love-heart-mascot.svg" alt="" aria-hidden="true"><div class="kicker" style="justify-content:center;margin-top:1.25em">Smart Alert Bracelet</div><h2>Terima kasih</h2><p>Diskusi dan tanya jawab</p><div class="cover-team" style="justify-content:center"><div><strong>Aisyah Nur Fadilah</strong><small>2810011654</small></div><div><strong>Frisco Thioris</strong><small>2810010733</small></div></div></div>
         <footer class="slide-foot" style="position:absolute;left:6%;right:6%;bottom:3.2%"><span>SATU University · 2026</span><span class="section-name">16 / 16</span></footer>
       </section>
     </div>
