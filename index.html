@@ -167,19 +167,15 @@ if (!mpu.begin()) {
 mpu.setAccelerometerRange(MPU6050_RANGE_8_G);
 mpu.setFilterBandwidth(MPU6050_BAND_21_HZ);
 
-
 sensors_event_t a, g, temp;
 mpu.getEvent(&a, &g, &temp);
 
-// Menghitung resultan percepatan sumbu X, Y, dan Z
 float totalAccel = sqrt(
   a.acceleration.x * a.acceleration.x +
   a.acceleration.y * a.acceleration.y +
   a.acceleration.z * a.acceleration.z
 );
 
-
-// Mendeteksi indikasi gerakan jatuh
 if (!statusAlarm) {
   if (!waitingStability &&
       (totalAccel > FALL_ACCEL_HIGH || totalAccel < FALL_ACCEL_LOW)) {
