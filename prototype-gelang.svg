@@ -21,6 +21,11 @@
       <stop offset="0" stop-color="#e9b5c7"/>
       <stop offset="1" stop-color="#c96f8e"/>
     </linearGradient>
+    <linearGradient id="pod" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8d7e2"/>
+      <stop offset=".58" stop-color="#edb1c5"/>
+      <stop offset="1" stop-color="#d887a2"/>
+    </linearGradient>
     <linearGradient id="sensor" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#57404a"/>
       <stop offset="1" stop-color="#241a20"/>
@@ -55,28 +60,16 @@
     <circle cx="629" cy="627.5" r="3.5" fill="#ffe5ee"/>
     <circle cx="650" cy="627.5" r="3.5" fill="#ffe5ee"/>
 
-    <g transform="translate(-4 -167) translate(597 450) scale(.72) translate(-597 -450)" filter="url(#caseShadow)">
-      <rect x="455" y="505" width="46" height="62" rx="14" fill="url(#strap)" stroke="#ca7893" stroke-width="2"/>
-      <rect x="693" y="505" width="46" height="62" rx="14" fill="url(#strap)" stroke="#ca7893" stroke-width="2"/>
-      <rect x="423" y="377" width="354" height="177" rx="56" fill="url(#caseSide)" opacity=".8"/>
-      <rect x="414" y="362" width="366" height="177" rx="55" fill="url(#case)" stroke="#e4c4d0" stroke-width="3"/>
-      <path d="M450 379c44-23 248-24 289 1" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".95"/>
-
-      <rect x="439" y="389" width="91" height="123" rx="40" fill="#f3e5eb" stroke="#e6d1da" stroke-width="2"/>
-      <circle cx="484" cy="450" r="31" fill="url(#sensor)"/>
-      <circle cx="484" cy="450" r="19" fill="#f1cedb"/>
-      <circle cx="484" cy="450" r="10" fill="#fff5f8"/>
-      <circle cx="484" cy="450" r="4.5" fill="#c85f87"/>
-      <path d="M465 450h9l5-8 7 16 6-8h8" fill="none" stroke="#bf5b7f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-
-      <circle cx="735" cy="400" r="10" fill="url(#metal)" stroke="#dfc7d1" stroke-width="2"/>
-      <circle cx="735" cy="433" r="8" fill="#53a889"/>
-      <circle cx="735" cy="433" r="14" fill="none" stroke="#53a889" stroke-opacity=".2" stroke-width="4"/>
-
-      <rect x="686" y="464" width="62" height="47" rx="22" fill="#f6e5ec" stroke="#eccbd7" stroke-width="2"/>
-      <circle cx="717" cy="487" r="13" fill="#c85f87"/>
-      <path d="M717 480v14m-7-7h14" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
-      <rect x="767" y="416" width="15" height="34" rx="7.5" fill="#dca2b7" stroke="#c97b97" stroke-width="2"/>
+    <g filter="url(#caseShadow)">
+      <rect x="546" y="239" width="108" height="74" rx="36" fill="url(#pod)" stroke="#cf7995" stroke-width="2.5"/>
+      <path d="M562 247c18-9 58-9 76 0" fill="none" stroke="#ffeef4" stroke-width="4" stroke-linecap="round" opacity=".9"/>
+      <circle cx="579" cy="276" r="19" fill="url(#sensor)"/>
+      <circle cx="579" cy="276" r="11" fill="#edc5d3"/>
+      <circle cx="579" cy="276" r="5.5" fill="#fff5f8"/>
+      <circle cx="579" cy="276" r="2.5" fill="#c85f87"/>
+      <circle cx="621" cy="261" r="4.5" fill="url(#metal)" stroke="#d7aabd" stroke-width="1"/>
+      <circle cx="621" cy="290" r="8.5" fill="#c85f87"/>
+      <path d="M621 286v8m-4-4h8" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
     </g>
   </g>
 </svg>
