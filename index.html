@@ -151,28 +151,46 @@
       </section>
 
 <section class="slide core-code-slide" data-title="Kode inti deteksi gerak">
-<header class="slide-head"><div><div class="kicker">Program inti · 1 dari 3</div><h2>MPU-6050 mengenali indikasi gerak jatuh</h2></div><p class="head-note">Akselerasi tiga sumbu diringkas menjadi satu nilai resultan.</p></header>
-<div class="content code-layout"><pre class="code-block">constexpr float ACCEL_HIGH = 20.0;
+<header class="slide-head"><div><div class="kicker">Program inti · 1 dari 3</div><h2>MPU-6050 mengenali indikasi gerak jatuh</h2></div><p class="head-note">Kode lengkap untuk inisialisasi sensor, membaca akselerasi, dan memicu validasi.</p></header>
+<div class="content code-layout"><pre class="code-block">#include &lt;Wire.h&gt;
+#include &lt;Adafruit_MPU6050.h&gt;
+#include &lt;Adafruit_Sensor.h&gt;
+#include &lt;math.h&gt;
+
+Adafruit_MPU6050 mpu;
+constexpr float ACCEL_HIGH = 20.0;
 constexpr float ACCEL_LOW = 3.0;
 constexpr unsigned long STABILIZE_MS = 4000;
 
-if (!mpu.begin()) {
-  Serial.println("MPU-6050 belum aktif");
-}
-mpu.setAccelerometerRange(MPU6050_RANGE_8_G);
-mpu.setFilterBandwidth(MPU6050_BAND_21_HZ);
+void setup() {
+  Serial.begin(115200);
+  Wire.begin(21, 22);  // SDA, SCL
 
-mpu.getEvent(&amp;a, &amp;g, &amp;temp);
-float totalAccel = sqrt(
-  sq(a.acceleration.x) +
-  sq(a.acceleration.y) +
-  sq(a.acceleration.z)
-);
-if (totalAccel &gt; ACCEL_HIGH || totalAccel &lt; ACCEL_LOW) {
-  delay(STABILIZE_MS);
-  // lanjutkan ke pemeriksaan BPM
+  if (!mpu.begin()) {
+    Serial.println("MPU-6050 belum aktif");
+    while (true) delay(10);
+  }
+  mpu.setAccelerometerRange(MPU6050_RANGE_8_G);
+  mpu.setFilterBandwidth(MPU6050_BAND_21_HZ);
+}
+
+void loop() {
+  sensors_event_t a, g, temp;
+  mpu.getEvent(&amp;a, &amp;g, &amp;temp);
+
+  float x = a.acceleration.x;
+  float y = a.acceleration.y;
+  float z = a.acceleration.z;
+  float totalAccel = sqrt(x * x + y * y + z * z);
+
+  if (totalAccel &gt; ACCEL_HIGH || totalAccel &lt; ACCEL_LOW) {
+    Serial.println("Indikasi gerak jatuh");
+    delay(STABILIZE_MS);
+    // lanjutkan ke validasi BPM
+  }
+  delay(100);
 }</pre><aside class="code-copy"><div class="code-note-heading"><span class="code-note-number">01</span><div><span class="code-note-kicker">SENSOR GERAK</span><h3>MPU-6050</h3></div></div><p class="code-note-lead">Gerak melewati ambang menjadi indikasi awal, bukan konfirmasi jatuh.</p><dl class="code-facts"><div><dt>Bus</dt><dd>I²C · SDA 21 / SCL 22</dd></div><div><dt>Ambang</dt><dd>&gt;20,0 atau &lt;3,0 m/s²</dd></div><div><dt>Jeda</dt><dd>4 detik sebelum validasi BPM</dd></div></dl></aside></div>
-<footer class="slide-foot"><span>Cuplikan logika poin 1 pada laporan · ambang perlu diuji dan dikalibrasi.</span><span class="section-name"></span></footer></section>
+<footer class="slide-foot"><span>Implementasi bagian MPU-6050 berdasarkan logika laporan; listing sumber aslinya hanya menampilkan cuplikan.</span><span class="section-name"></span></footer></section>
 <section class="slide core-code-slide" data-title="Kode inti simulasi BPM">
 <header class="slide-head"><div><div class="kicker">Program inti · 2 dari 3</div><h2>Potensiometer mensimulasikan nilai BPM</h2></div><p class="head-note">Input analog menggantikan sensor MAX30102 pada simulasi Wokwi.</p></header>
 <div class="content code-layout"><pre class="code-block">constexpr int PIN_BPM = 34;
