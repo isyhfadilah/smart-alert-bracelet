@@ -299,8 +299,7 @@ body{background:#fff0f5}
 .route-endpoint>span{display:inline-block;padding:.3em .65em;border-radius:999px;background:#fff;color:var(--accent);font-size:.6em;letter-spacing:.11em}
 .route-endpoint.cloud>span{background:#fde4ee;color:var(--accent)}
 .route-endpoint>strong{margin:.45em 0 .3em;font-size:2.1em}
-.route-endpoint>p{font-size:.76em;line-height:1.45}
-.route-endpoint>p{color:#fff1f6}
+.route-endpoint>p{color:#fff1f6;font-size:.76em;line-height:1.45}
 .route-endpoint.cloud>strong{color:var(--accent)}
 .route-endpoint.cloud>p{color:#62545c}
 .route-connector{position:relative;display:grid;grid-template-rows:auto auto;justify-items:center;align-content:center;gap:.55em;height:100%}
